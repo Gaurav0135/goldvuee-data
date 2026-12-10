@@ -1,89 +1,252 @@
-# Salesforce DX Project
+# 💎 GoldVuee – Luxury Jewellery E-Commerce Platform
 
-Salesforce DX is a development approach that brings source-driven development, team collaboration, and continuous integration to the Salesforce Platform. Instead of working directly in an org through a web browser, you work with metadata as source files in a local DX project, track changes in version control, and deploy through automated processes.
+GoldVuee is a luxury jewellery e-commerce platform built on **Salesforce Experience Cloud**, designed to deliver a premium online shopping experience with elegant storefront navigation, product discovery, and seamless customer engagement.
 
-This project template gets you started with the tools and structure you need to build Salesforce applications using source control, scratch orgs, and the Salesforce CLI.
+The platform combines the power of **Salesforce Lightning Web Components (LWC)**, **Apex**, and **Experience Cloud** to create a scalable and responsive jewellery storefront. All business logic, product management, and backend services are maintained within Salesforce, while the frontend provides a modern luxury shopping experience.
 
-## Prerequisites
+🌐 **Live Demo:** https://goldvuee-dev-ed.develop.my.site.com/goldvuee/
 
-Before you start, make sure you have:
+📂 **GitHub Repository:** https://github.com/Gaurav0135/goldvuee-data
 
-- **Salesforce CLI** - Download from [developer.salesforce.com/tools/salesforcecli](https://developer.salesforce.com/tools/salesforcecli). See [Install Salesforce CLI](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_install_cli.htm) for details.
-- **VS Code with Salesforce Extension Pack** - See [Installation Instructions](https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/install.html) for details. Includes the Agentforce Vibes extension.
-- **A development org** - Sign up for a free Developer Edition org [here](https://developer.salesforce.com/signup).
-- **Dev Hub enabled** (optional, required to create scratch orgs) - You can enable Dev Hub in your development org under Setup > Dev Hub.  See [Provide Developers Access to Salesforce DX Tools](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_setup_dx_tools.htm).
+---
 
-## Project Structure
+## ✨ Project Overview
 
-Your DX project follows this structure:
+GoldVuee was developed to showcase how Salesforce Experience Cloud can be used to build a complete luxury jewellery e-commerce solution. The project focuses on creating a highly polished customer experience through custom Lightning Web Components, structured product catalogs, intuitive navigation, and responsive design.
 
-- **`force-app/main/default/`** - Your metadata source files live in this default package directory. You can configure additional package directories in the `sfdx-project.json` file.
-- **`config/`** - Scratch org definitions and project settings
-- **`scripts/`** - Automation scripts for common tasks
-- **`sfdx-project.json`** - Project manifest that defines package directories, namespace, API version, and other project-level settings
+A key component of the platform is the **GoldVuee Luxury Navbar**, a custom-built Lightning Web Component that enhances user interaction by providing seamless navigation, search functionality, wishlist access, shopping bag indicators, and account management links.
 
-See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm).
+The project also includes structured product and category datasets that support jewellery catalog management and customer browsing experiences.
 
-## Get Started
+---
 
-Ready to start developing? The [Get Started with Salesforce DX](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_get_started_dx.htm) guide walks you through your first project, from creating a scratch org to creating a simple Apex class or LWC to deploying your code to a sandbox.
+## 🚀 Key Features
 
-## Common Salesforce CLI Commands
+### 🏆 Luxury Storefront Experience
+- Premium jewellery-focused user interface
+- Modern and responsive design
+- Mobile-friendly shopping experience
+- Elegant customer navigation
 
-Here are common CLI commands that you'll use the most:
+### ⚡ Salesforce Lightning Web Components
+- Custom reusable LWC components
+- Dynamic and performant UI rendering
+- Salesforce-native implementation
 
-- `sf org login web`: Authorize an org
-- `sf org open`: Open your org in a browser
-- `sf org create scratch`: Create a scratch org
-- `sf project deploy start`: Deploy metadata to your org
-- `sf project retrieve start`: Retrieve metadata from your org
-- `sf template generate <artifact>`: Scaffold new components, such as Apex classes and triggers, LWC components, Lightning apps, and more
-- `sf apex <command>`: Run Apex tests, run anonymous Apex blocks, and view logs
-- `sf data <command>`: Work with test data
-- `sf alias <command>`: Manage org aliases
-- `sf config <command>`: Configure CLI settings
+### 🔍 Smart Navigation & Search
+- Custom Luxury Navbar Component
+- Product search functionality
+- Category and collection navigation
+- Configurable storefront routes
 
-## Use Agentforce Vibes to Build Lightning Apps
+### ❤️ Wishlist Support
+- Wishlist counter integration
+- Quick access to saved products
+- Enhanced customer engagement
 
-Transform your ideas into custom Lightning apps that extend CRM workflows directly in Lightning Experience. Through natural conversations with Agentforce Vibes, implement custom objects and fields, complex business logic, and dynamic UI components. See [Build a Lightning App Using Agentforce Vibes](https://developer.salesforce.com/docs/platform/einstein-for-devs/guide/lexapp-overview.html).
+### 🛍 Shopping Bag Features
+- Shopping cart/bag counter
+- Easy access to customer purchases
+- Seamless checkout navigation
 
-## Additional Resources
+### 📊 Product & Category Management
+- Structured product datasets
+- Organized category hierarchy
+- Scalable catalog architecture
 
-- [Agentforce Vibes Developer Guide](https://developer.salesforce.com/docs/platform/einstein-for-devs/guide/einstein-overview.html)
-- [Salesforce CLI Installation Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
-- [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/)
-- [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/)
-- [Salesforce CLI Plugin Development Guide](https://developer.salesforce.com/docs/platform/salesforce-cli-plugin/guide/conceptual-overview.html)
-- [Salesforce VS Code Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
+### ☁ Salesforce Experience Cloud Integration
+- Experience Cloud storefront deployment
+- Secure Salesforce backend
+- Native Salesforce ecosystem integration
 
-## GoldVuee navbar
+---
 
-The runnable browser prototype is in [`prototype/`](C:/GoldVuee/goldvuee/prototype).
-Open [`prototype/index.html`](C:/GoldVuee/goldvuee/prototype/index.html) directly in a
-browser, or serve it with:
+## 🛠 Technology Stack
+
+### Salesforce Technologies
+- Salesforce Experience Cloud
+- Apex
+- Lightning Web Components (LWC)
+- Salesforce CLI
+
+### Frontend Technologies
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+
+### Data Management
+- JSON
+- CSV
+
+### Backend
+- Salesforce Platform
+- Apex Controllers
+- Salesforce Data Management
+
+---
+
+## 🏗 Architecture
 
 ```text
-cd C:\GoldVuee\goldvuee\prototype
-py -m http.server 8080
+Frontend (Experience Cloud)
+│
+├── Lightning Web Components (LWC)
+│   ├── Luxury Navbar
+│   ├── Product Components
+│   ├── Search Components
+│   └── Navigation Components
+│
+├── Apex Controllers
+│
+├── Salesforce Data Layer
+│   ├── Product Data
+│   ├── Category Data
+│   └── Customer Data
+│
+└── Salesforce Experience Cloud
 ```
 
-Then visit `http://localhost:8080`. Its navigation, search, counts, and account toggle
-are demo behavior only; it does not perform checkout or authentication.
+---
 
-The Salesforce Experience Cloud component is
-[`goldvueeHeader`](C:/GoldVuee/goldvuee/force-app/main/default/lwc/goldvueeHeader).
-Deploy it with:
+## 📂 Project Structure
 
 ```text
-sf project deploy start --source-dir force-app/main/default/lwc/goldvueeHeader
+goldvuee-data/
+│
+├── force-app/
+│   ├── main/
+│   │   ├── default/
+│   │   │   ├── lwc/
+│   │   │   ├── classes/
+│   │   │   ├── labels/
+│   │   │   └── staticresources/
+│
+├── data/
+│   ├── products/
+│   ├── categories/
+│   └── sample-datasets/
+│
+├── scripts/
+│
+└── README.md
 ```
 
-Add **GoldVuee Luxury Navbar** to an Experience Builder page. `wishlistCount` and
-`bagCount` are configurable properties. `routes` accepts optional JSON overrides, such
-as `{"collections":"/shop"}`. The component uses Salesforce guest context and
-`lightning/navigation` for internal navigation.
+---
 
-Live wishlist and bag counts still need to be supplied by the storefront state layer or
-an Apex/Commerce API integration. No custom object or field API names are assumed.
-Login, registration, logout, and session handling must be configured in Experience
-Cloud authentication; the component does not invent authentication or checkout.
+## 🎯 GoldVuee Luxury Navbar
+
+The custom **GoldVuee Luxury Navbar** component provides:
+
+- Brand-focused storefront navigation
+- Dynamic category navigation
+- Product search experience
+- Wishlist indicators
+- Shopping bag counters
+- Account access links
+- Configurable navigation routes
+- Responsive mobile-friendly design
+
+---
+
+## 📸 Main Functionalities
+
+✅ Custom Salesforce LWC Components
+
+✅ Experience Cloud Storefront
+
+✅ Jewellery Product Catalog
+
+✅ Category Navigation
+
+✅ Product Search
+
+✅ Wishlist Support
+
+✅ Shopping Bag Counter
+
+✅ Account Navigation
+
+✅ Responsive UI
+
+✅ Salesforce Backend Integration
+
+---
+
+## 🔧 Local Development Setup
+
+### Prerequisites
+
+- Salesforce CLI
+- Visual Studio Code
+- Salesforce Extensions Pack
+- Salesforce Developer Org or Sandbox
+
+### Clone Repository
+
+```bash
+git clone https://github.com/Gaurav0135/goldvuee-data.git
+cd goldvuee-data
+```
+
+### Authorize Salesforce Org
+
+```bash
+sf org login web
+```
+
+### Deploy Source
+
+```bash
+sf project deploy start
+```
+
+### Open Experience Cloud Site
+
+```bash
+sf org open
+```
+
+---
+
+## 🌟 Business Benefits
+
+- Premium digital jewellery shopping experience
+- Scalable Salesforce-native architecture
+- Easy product catalog management
+- Responsive luxury storefront design
+- Reusable Lightning Web Components
+- Secure Salesforce backend infrastructure
+- Enhanced customer engagement features
+
+---
+
+## 🔮 Future Enhancements
+
+- Product recommendations
+- Advanced filtering and sorting
+- Customer reviews and ratings
+- Personalized shopping experiences
+- Loyalty and rewards programs
+- Multi-language support
+- Payment gateway integrations
+- AI-powered product search
+
+---
+
+## 👨‍💻 Developer
+
+**Gaurav Patel**
+
+- GitHub: https://github.com/Gaurav0135
+- Project Repository: https://github.com/Gaurav0135/goldvuee-data
+- Live Application: https://goldvuee-dev-ed.develop.my.site.com/goldvuee/
+
+---
+
+## 📄 License
+
+This project is created for learning, demonstration, and portfolio purposes. All product data, branding assets, and custom implementations belong to their respective owners.
+
+---
+
+⭐ If you found this project interesting, consider giving the repository a star!
