@@ -252,6 +252,7 @@ This project is created for learning, demonstration, and portfolio purposes. All
 ⭐ If you found this project interesting, consider giving the repository a star!
 <img width="1855" height="720" alt="image" src="https://github.com/user-attachments/assets/76d716a3-6e1b-46e7-a455-75b42385e3be" />
 <img width="1803" height="882" alt="image" src="https://github.com/user-attachments/assets/5c903cc2-fb93-46f4-b4a4-44a1ce3a7268" />
+<img width="1880" height="912" alt="image" src="https://github.com/user-attachments/assets/08e7f2e0-9a03-4146-a341-b527a05dd465" />
 
 <img width="1593" height="777" alt="image" src="https://github.com/user-attachments/assets/a475f54e-ec84-4b38-9896-b718dee062f6" />
 <img width="1445" height="685" alt="image" src="https://github.com/user-attachments/assets/9b39aad3-f459-4918-b907-8d2ba923c660" />
